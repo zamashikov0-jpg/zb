@@ -1,0 +1,7 @@
+# The site is a single static HTML page stored in the file "1" (no framework,
+# no package manager, no dependencies). The build step copies it to
+# dist/index.html so it is served at "/" with an HTML content type, and copies
+# the images folder (logo) next to it.
+[build]
+  command = "mkdir -p dist && cp 1 dist/index.html && cp -r images dist/"
+  publish = "dist"
