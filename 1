@@ -1,0 +1,187 @@
+<div class="vb-bkb-page">
+  <style>
+    .vb-bkb-page, .vb-bkb-page * { box-sizing: border-box; }
+    .vb-bkb-page { font-family: var(--t-text-font, Arial, sans-serif); line-height: 1.6; color: #333; background: #fff; overflow-x: hidden; }
+    .vb-bkb-container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* Hero */
+    .vb-bkb-hero { padding: 120px 0; background: linear-gradient(135deg, #1a237e, #4a2c85); color: #fff; text-align: center; }
+    .vb-bkb-hero__title { font-family: var(--t-headline-font, inherit); font-size: 56px; margin-bottom: 20px; }
+    .vb-bkb-hero__descr { font-size: 20px; margin-bottom: 40px; opacity: 0.9; }
+    .vb-bkb-hero__button { display: inline-block; padding: 18px 36px; background: #ffca28; color: #000; text-decoration: none; font-weight: bold; border-radius: 50px; font-size: 18px; transition: transform 0.3s ease; }
+    .vb-bkb-hero__button:hover { transform: scale(1.05); }
+
+    /* Features / About */
+    .vb-bkb-about { padding: 80px 0; background: #f8f9fa; }
+    .vb-bkb-section-title { font-family: var(--t-headline-font, inherit); text-align: center; font-size: 40px; margin-bottom: 50px; color: #1a237e; }
+    .vb-bkb-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+    .vb-bkb-card { background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); text-align: center; }
+    .vb-bkb-card__icon { width: 50px; height: 50px; margin-bottom: 20px; }
+    .vb-bkb-card__button { display: inline-block; margin-top: 15px; padding: 10px 24px; background: #ffca28; color: #000; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 14px; transition: transform 0.3s ease; }
+    .vb-bkb-card__button:hover { transform: scale(1.05); }
+
+    /* Methodology */
+    .vb-met-methodology { padding: 80px 0; background: #fff; }
+    .vb-met-promo { margin-top: 50px; padding: 40px; background: #4a2c85; color: #fff; text-align: center; border-radius: 15px; }
+    .vb-met-promo-button { display: inline-block; margin-top: 20px; padding: 15px 30px; background: #ffca28; color: #000; text-decoration: none; border-radius: 50px; font-weight: bold; }
+
+    /* Coaches */
+    .vb-bkb-coaches { padding: 80px 0; background: #f8f9fa; }
+    .vb-bkb-coach { text-align: center; }
+    .vb-bkb-coach__img { width: 150px; height: 150px; background: #ddd; border-radius: 50%; margin: 0 auto 20px; object-fit: cover; }
+
+    /* Form */
+    .vb-bkb-form-section { padding: 80px 0; background: #1a237e; color: #fff; }
+    .vb-bkb-form { max-width: 600px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 15px; color: #333; }
+    .vb-input-group { margin-bottom: 20px; }
+    .vb-input-group label { display: block; margin-bottom: 8px; font-weight: bold; }
+    .vb-input-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; }
+    .vb-input-group input:focus { outline: 2px solid #4a2c85; }
+    .t-input-error { color: #d32f2f; font-size: 13px; margin-top: 4px; min-height: 18px; }
+    .t-submit { width: 100%; padding: 15px; background: #4a2c85; color: #fff; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 16px; }
+    .t-submit:hover { background: #5a3a95; }
+    .vb-bkb-form-success { text-align: center; color: #2e7d32; font-weight: bold; display: none; }
+
+    /* Мобильная версия */
+    @media (max-width: 640px) {
+      .vb-bkb-hero { padding: 70px 0; }
+      .vb-bkb-hero__title { font-size: 34px; }
+      .vb-bkb-hero__descr { font-size: 17px; }
+      .vb-bkb-section-title { font-size: 28px; margin-bottom: 30px; }
+      .vb-bkb-about, .vb-met-methodology, .vb-bkb-coaches, .vb-bkb-form-section { padding: 50px 0; }
+      .vb-bkb-form { padding: 25px; }
+    }
+  </style>
+
+  <section class="vb-bkb-hero" data-section-name="Обложка" aria-labelledby="vb-bkb-hero-title">
+    <div class="vb-bkb-container">
+      <h1 id="vb-bkb-hero-title" class="vb-bkb-hero__title"><strong>"Звездный бросок"</strong></h1>
+      <p class="vb-bkb-hero__descr">Баскетбольная секция для детей от 7 до 13 лет.</p>
+      <a href="#vb-bkb-form-anchor" class="vb-bkb-hero__button">Записаться на тренировку</a>
+    </div>
+  </section>
+
+  <section class="vb-bkb-about" data-section-name="Почему мы" aria-labelledby="vb-about-title">
+    <div class="vb-bkb-container">
+      <h2 id="vb-about-title" class="vb-bkb-section-title">Почему выбирают нас</h2>
+      <div class="vb-bkb-grid">
+        <div class="vb-bkb-card">
+          <img src="https://static.tildacdn.pub/lib/icons/tilda/win_pedestal.svg" class="vb-bkb-card__icon" alt="">
+          <h3>Профессиональный рост</h3>
+          <p>Раскрываем потенциал каждого ребенка через системные тренировки.</p>
+        </div>
+        <div class="vb-bkb-card">
+          <img src="https://static.tildacdn.pub/lib/icons/tilda/safe_safekeeping_key.svg" class="vb-bkb-card__icon" alt="">
+          <h3>Безопасность</h3>
+          <p>Уделяем особое внимание технике и предотвращению травм.</p>
+        </div>
+        <div class="vb-bkb-card">
+          <img src="https://static.tildacdn.pub/lib/icons/tilda/basketball.svg" class="vb-bkb-card__icon" alt="">
+          <h3>Командный дух</h3>
+          <p>Учим дружить и побеждать вместе с командой.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vb-met-methodology" data-section-name="Методика" aria-labelledby="vb-met-title">
+    <div class="vb-bkb-container">
+      <h2 id="vb-met-title" class="vb-bkb-section-title">Наша методика</h2>
+      <div class="vb-bkb-grid">
+        <div class="vb-bkb-card"><h3>Индивидуальный подход</h3><p>Учитываем темп развития каждого ребенка.</p></div>
+        <div class="vb-bkb-card"><h3>Базовая техника</h3><p>Правильный дриблинг и бросок с первых дней.</p></div>
+        <div class="vb-bkb-card"><h3>Игровая практика</h3><p>Регулярные дружеские матчи и турниры.</p></div>
+      </div>
+      <div class="vb-met-promo">
+        <p style="font-size: 24px; font-weight: bold;">Первое пробное занятие — БЕСПЛАТНО!</p>
+        <a href="#vb-bkb-form-anchor" class="vb-met-promo-button">Записаться сейчас</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="vb-bkb-pricing" data-section-name="Абонементы" aria-labelledby="vb-pricing-title">
+    <div class="vb-bkb-container">
+      <h2 id="vb-pricing-title" class="vb-bkb-section-title">Абонементы</h2>
+      <div class="vb-bkb-grid">
+        <div class="vb-bkb-card">
+          <h3 style="color: #4a2c85;">4 занятия в месяц</h3>
+          <p style="font-size: 28px; font-weight: bold; margin: 20px 0;">1800 ₽</p>
+          <p>4 тренировки в месяц</p>
+          <a href="#vb-bkb-form-anchor" class="vb-bkb-card__button">Записаться</a>
+        </div>
+        <div class="vb-bkb-card" style="border: 2px solid #ffca28;">
+          <h3 style="color: #4a2c85;">Оптимальный</h3>
+          <p style="font-size: 28px; font-weight: bold; margin: 20px 0;">3600 ₽</p>
+          <p>8 тренировок в месяц</p>
+          <span style="font-size: 12px; color: #ffca28; font-weight: bold;">ХИТ ПРОДАЖ</span><br>
+          <a href="#vb-bkb-form-anchor" class="vb-bkb-card__button">Записаться</a>
+        </div>
+        <div class="vb-bkb-card">
+          <h3 style="color: #4a2c85;">Одноразовое занятие</h3>
+          <p style="font-size: 28px; font-weight: bold; margin: 20px 0;">500 ₽</p>
+          <p>Пробная или разовая тренировка</p>
+          <a href="#vb-bkb-form-anchor" class="vb-bkb-card__button">Записаться</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vb-bkb-coaches" data-section-name="Тренеры" aria-labelledby="vb-coaches-title">
+    <div class="vb-bkb-container">
+      <h2 id="vb-coaches-title" class="vb-bkb-section-title">Наши тренеры</h2>
+      <div class="vb-bkb-grid">
+        <div class="vb-bkb-coach">
+          <img src="https://static.tildacdn.pub/tila3666-3732-4464-a165-373934653734/cca24ceb-51d6-4223-a.jpg" class="vb-bkb-coach__img" alt="Тренер Замащиков Степан Алексеевич">
+          <h3>Замащиков Степан Алексеевич</h3>
+          <p>Учитель физкультуры, тренер по игровым видам спорта.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vb-bkb-form-anchor" class="vb-bkb-form-section" data-section-name="Форма записи" aria-labelledby="vb-form-title">
+    <div class="vb-bkb-container">
+      <h2 id="vb-form-title" class="vb-bkb-section-title" style="color: #fff;">Записаться на тренировку</h2>
+      <form id="vb-bkb-form" name="form" class="vb-bkb-form js-form-process" action="#" method="POST" data-vibeblock-form="true" data-formactiontype="2" data-inputbox=".vb-input-group" novalidate="">
+        <div class="vb-input-group">
+          <label for="vb-name">Имя ребенка</label>
+          <input type="text" id="vb-name" name="Name" class="js-tilda-rule" data-tilda-req="1" required placeholder="Иван Иванов">
+          <div class="t-input-error"></div>
+        </div>
+        <div class="vb-input-group">
+          <label for="vb-phone">Телефон родителей</label>
+          <input type="tel" id="vb-phone" name="Phone" class="js-tilda-rule" data-tilda-req="1" required placeholder="+7 (000) 000-00-00">
+          <div class="t-input-error"></div>
+        </div>
+        <button type="submit" class="t-submit"><span class="t-btnflex__text">Отправить заявку</span></button>
+        <p class="vb-bkb-form-success">Заявка отправлена! Мы свяжемся с вами в ближайшее время.</p>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    // Проверка формы, если страница работает вне конструктора.
+    // Внутри Tilda/vibeblock этот обработчик можно убрать — там форма обрабатывается штатно.
+    document.getElementById('vb-bkb-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var ok = true;
+      this.querySelectorAll('.vb-input-group input').forEach(function (input) {
+        var errorBox = input.closest('.vb-input-group').querySelector('.t-input-error');
+        if (!input.value.trim()) {
+          errorBox.textContent = 'Заполните это поле';
+          ok = false;
+        } else if (input.type === 'tel' && !/^\+?[\d\s()-]{10,}$/.test(input.value.trim())) {
+          errorBox.textContent = 'Введите корректный номер телефона';
+          ok = false;
+        } else {
+          errorBox.textContent = '';
+        }
+      });
+      if (ok) {
+        // Здесь подключается отправка: fetch на ваш обработчик, Telegram Bot API, сервис типа Formspree и т.п.
+        this.querySelector('.vb-bkb-form-success').style.display = 'block';
+        this.reset();
+      }
+    });
+  </script>
+</div>
